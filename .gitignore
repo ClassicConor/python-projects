@@ -1,0 +1,13 @@
+# macOS and Windows
+.DS_Store
+desktop.ini
+
+# Keys and passwords
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
